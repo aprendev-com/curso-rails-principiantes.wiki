@@ -18,6 +18,8 @@
 
 ```rbenv global 3.1.1```
 
+```source ~/.zshrc```
+
 4. Instalando Rails
 
 ```gem install rails```
