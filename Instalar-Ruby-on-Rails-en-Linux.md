@@ -50,4 +50,8 @@
 
 ```sudo apt install postgresql libpq-dev```
 
+```sudo systemctl start postgresql.service```
+
+```sudo systemctl enable postgresql.service```
+
 ```sudo -u postgres createuser tuusuariodeubuntu -s```
